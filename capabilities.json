@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "setup": "https://getgrowthos.app/setup.md",
+  "modes": [
+    "pasted-data",
+    "authorised-browser"
+  ],
+  "mcp": {
+    "status": "test-only",
+    "readOnly": true,
+    "records": [
+      "audits",
+      "articles"
+    ]
+  },
+  "skills": [
+    {
+      "slug": "website-audit",
+      "title": "Audit my website",
+      "group": "Audit",
+      "url": "https://getgrowthos.app/skills/website-audit",
+      "workspace": "https://getgrowthos.app/dashboard/seo-audit",
+      "input": "Page URL and target audience",
+      "result": "Page, evidence, priority, fix and verification step",
+      "mcpRead": "audits",
+      "instructions": "https://getgrowthos.app/skills/website-audit/SKILL.md"
+    },
+    {
+      "slug": "prioritise-fixes",
+      "title": "Prioritise SEO fixes",
+      "group": "Audit",
+      "url": "https://getgrowthos.app/skills/prioritise-fixes",
+      "workspace": "https://getgrowthos.app/dashboard/seo-audit",
+      "input": "Saved audit and release goal",
+      "result": "Ordered tickets with affected URLs, owner role and acceptance check",
+      "mcpRead": "audits",
+      "instructions": "https://getgrowthos.app/skills/prioritise-fixes/SKILL.md"
+    },
+    {
+      "slug": "ai-search-readiness",
+      "title": "Check AI search readiness",
+      "group": "Audit",
+      "url": "https://getgrowthos.app/skills/ai-search-readiness",
+      "workspace": "https://getgrowthos.app/dashboard/seo-audit",
+      "input": "Page audit or page copy and buyer question",
+      "result": "Question, supporting passage, gap and suggested answer",
+      "mcpRead": "audits",
+      "instructions": "https://getgrowthos.app/skills/ai-search-readiness/SKILL.md"
+    },
+    {
+      "slug": "compare-audits",
+      "title": "Compare two audits",
+      "group": "Audit",
+      "url": "https://getgrowthos.app/skills/compare-audits",
+      "workspace": "https://getgrowthos.app/dashboard/seo-audit",
+      "input": "Two dated audits for the same site",
+      "result": "Dates, comparable scope, new, recurring, resolved and unknown issues",
+      "mcpRead": "audits",
+      "instructions": "https://getgrowthos.app/skills/compare-audits/SKILL.md"
+    },
+    {
+      "slug": "keyword-research",
+      "title": "Research a keyword",
+      "group": "Research",
+      "url": "https://getgrowthos.app/skills/keyword-research",
+      "workspace": "https://getgrowthos.app/dashboard/research",
+      "input": "Seed phrase, language and market",
+      "result": "Query clusters, intent, evidence and recommended primary term",
+      "mcpRead": null,
+      "instructions": "https://getgrowthos.app/skills/keyword-research/SKILL.md"
+    },
+    {
+      "slug": "content-opportunities",
+      "title": "Find content opportunities",
+      "group": "Research",
+      "url": "https://getgrowthos.app/skills/content-opportunities",
+      "workspace": "https://getgrowthos.app/dashboard/research",
+      "input": "Market, research results and existing page inventory",
+      "result": "Ranked opportunities with supporting query and update or create decision",
+      "mcpRead": null,
+      "instructions": "https://getgrowthos.app/skills/content-opportunities/SKILL.md"
+    },
+    {
+      "slug": "content-plan",
+      "title": "Plan my next month of content",
+      "group": "Research",
+      "url": "https://getgrowthos.app/skills/content-plan",
+      "workspace": "https://getgrowthos.app/dashboard/research",
+      "input": "Research brief, goal, audience and publishing cadence",
+      "result": "Weekly schedule with target query, angle, internal link and goal",
+      "mcpRead": null,
+      "instructions": "https://getgrowthos.app/skills/content-plan/SKILL.md"
+    },
+    {
+      "slug": "competitor-research",
+      "title": "Compare competitor content",
+      "group": "Research",
+      "url": "https://getgrowthos.app/skills/competitor-research",
+      "workspace": "https://getgrowthos.app/dashboard/research",
+      "input": "Target search, market and competitor URLs",
+      "result": "Comparison table, shared topics, missing evidence and differentiated angle",
+      "mcpRead": null,
+      "instructions": "https://getgrowthos.app/skills/competitor-research/SKILL.md"
+    },
+    {
+      "slug": "write-seo-article",
+      "title": "Write an SEO article",
+      "group": "Writer",
+      "url": "https://getgrowthos.app/skills/write-seo-article",
+      "workspace": "https://getgrowthos.app/dashboard/writer-v4",
+      "input": "Keyword, reader, language and approved sources",
+      "result": "Title, introduction, structured draft, sources and open questions",
+      "mcpRead": null,
+      "instructions": "https://getgrowthos.app/skills/write-seo-article/SKILL.md"
+    },
+    {
+      "slug": "improve-article",
+      "title": "Improve an existing article",
+      "group": "Writer",
+      "url": "https://getgrowthos.app/skills/improve-article",
+      "workspace": "https://getgrowthos.app/dashboard/writer/articles",
+      "input": "Article body, audience and tone",
+      "result": "Before and after passages with an editorial rationale",
+      "mcpRead": "articles",
+      "instructions": "https://getgrowthos.app/skills/improve-article/SKILL.md"
+    },
+    {
+      "slug": "article-quality",
+      "title": "Review article quality",
+      "group": "Writer",
+      "url": "https://getgrowthos.app/skills/article-quality",
+      "workspace": "https://getgrowthos.app/dashboard/writer/articles",
+      "input": "Draft and original brief",
+      "result": "Readiness verdict, quoted passages and prioritised edits",
+      "mcpRead": "articles",
+      "instructions": "https://getgrowthos.app/skills/article-quality/SKILL.md"
+    },
+    {
+      "slug": "research-to-article",
+      "title": "Turn research into an article",
+      "group": "Writer",
+      "url": "https://getgrowthos.app/skills/research-to-article",
+      "workspace": "https://getgrowthos.app/dashboard/research",
+      "input": "Selected research brief, reader and language",
+      "result": "Article draft, source mapping and unresolved claims",
+      "mcpRead": null,
+      "instructions": "https://getgrowthos.app/skills/research-to-article/SKILL.md"
+    },
+    {
+      "slug": "google-reviews",
+      "title": "Analyse Google reviews",
+      "group": "Local",
+      "url": "https://getgrowthos.app/skills/google-reviews",
+      "workspace": "https://getgrowthos.app/dashboard/local/reviews",
+      "input": "Location and review period",
+      "result": "Sample size, theme counts, evidence and an unpublished response",
+      "mcpRead": null,
+      "instructions": "https://getgrowthos.app/skills/google-reviews/SKILL.md"
+    },
+    {
+      "slug": "location-performance",
+      "title": "Find underperforming locations",
+      "group": "Local",
+      "url": "https://getgrowthos.app/skills/location-performance",
+      "workspace": "https://getgrowthos.app/dashboard/local/analytics",
+      "input": "Locations, period and comparison metric",
+      "result": "Location ranking, metric, coverage and next investigation",
+      "mcpRead": null,
+      "instructions": "https://getgrowthos.app/skills/location-performance/SKILL.md"
+    },
+    {
+      "slug": "business-profile",
+      "title": "Review my Google Business Profile",
+      "group": "Local",
+      "url": "https://getgrowthos.app/skills/business-profile",
+      "workspace": "https://getgrowthos.app/dashboard/local/optimization",
+      "input": "Location and verified business details",
+      "result": "Field, observed value, trusted source and proposed correction",
+      "mcpRead": null,
+      "instructions": "https://getgrowthos.app/skills/business-profile/SKILL.md"
+    },
+    {
+      "slug": "maps-rankings",
+      "title": "Review Maps rankings",
+      "group": "Local",
+      "url": "https://getgrowthos.app/skills/maps-rankings",
+      "workspace": "https://getgrowthos.app/dashboard/local/maps-reports",
+      "input": "Location, keyword and saved Maps scan",
+      "result": "Coverage, weakest areas, comparable movement and next checks",
+      "mcpRead": null,
+      "instructions": "https://getgrowthos.app/skills/maps-rankings/SKILL.md"
+    }
+  ]
+}
