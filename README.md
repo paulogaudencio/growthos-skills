@@ -2,7 +2,7 @@
 
 Choose a task below. Copy its prompt into your assistant, then share only the relevant evidence. For an agent with local file access, point it to the task's SKILL.md. No CLI installation is required.
 
-Start with a [free homepage check](https://getgrowthos.app/v3) or use your own material. Workspace tasks need an authorised browser session. MCP access is optional and restricted to read-only test connections for saved audits and articles. Confirm client and costs before a job. These instructions never authorise publication.
+Start with a [free homepage check](https://getgrowthos.app/v3) or use your own material. You can also work in an authorised browser session. GrowthOS members can connect a compatible MCP assistant. Read saved work for authorised clients. Each new keyword report, Writer draft or single-page audit needs separate confirmation in GrowthOS. For saved locations, reviews and Maps reports, grant Local read access when connecting. Reconnect to add this permission. Local drafts are unavailable. Nothing is published. Confirm client and costs before a job. These instructions never authorise publication.
 
 [Setup](setup.md) · [Capabilities](capabilities.json) · [Browser guides](https://getgrowthos.app/agents)
 
