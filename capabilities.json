@@ -1,17 +1,42 @@
 {
-  "version": 1,
+  "version": 4,
   "setup": "https://getgrowthos.app/setup.md",
   "modes": [
     "pasted-data",
-    "authorised-browser"
+    "authorised-browser",
+    "mcp-read",
+    "mcp-prepare"
   ],
   "mcp": {
-    "status": "test-only",
-    "readOnly": true,
+    "status": "workspace-members",
+    "connectUrl": "https://getgrowthos.app/mcp/connect",
+    "invitation": "https://getgrowthos.app/mcp/connect",
+    "assistants": [
+      "ChatGPT",
+      "Claude",
+      "Cursor",
+      "VS Code",
+      "Codex"
+    ],
+    "readOnly": false,
     "records": [
       "audits",
-      "articles"
-    ]
+      "articles",
+      "research",
+      "drafts",
+      "locations",
+      "reviews",
+      "maps_reports"
+    ],
+    "actions": [
+      "audit",
+      "research",
+      "article"
+    ],
+    "confirmation": "per-action-in-growthos",
+    "ceiling": "maximumCredits",
+    "publishing": false,
+    "local": "read-only"
   },
   "skills": [
     {
@@ -23,6 +48,18 @@
       "input": "Page URL and target audience",
       "result": "Page, evidence, priority, fix and verification step",
       "mcpRead": "audits",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read",
+          "mcp-prepare"
+        ],
+        "actions": [
+          "audit"
+        ],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/website-audit/SKILL.md"
     },
     {
@@ -34,6 +71,15 @@
       "input": "Saved audit and release goal",
       "result": "Ordered tickets with affected URLs, owner role and acceptance check",
       "mcpRead": "audits",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read"
+        ],
+        "actions": [],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/prioritise-fixes/SKILL.md"
     },
     {
@@ -45,6 +91,15 @@
       "input": "Page audit or page copy and buyer question",
       "result": "Question, supporting passage, gap and suggested answer",
       "mcpRead": "audits",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read"
+        ],
+        "actions": [],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/ai-search-readiness/SKILL.md"
     },
     {
@@ -56,6 +111,15 @@
       "input": "Two dated audits for the same site",
       "result": "Dates, comparable scope, new, recurring, resolved and unknown issues",
       "mcpRead": "audits",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read"
+        ],
+        "actions": [],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/compare-audits/SKILL.md"
     },
     {
@@ -66,7 +130,19 @@
       "workspace": "https://getgrowthos.app/dashboard/research",
       "input": "Seed phrase, language and market",
       "result": "Query clusters, intent, evidence and recommended primary term",
-      "mcpRead": null,
+      "mcpRead": "research",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read",
+          "mcp-prepare"
+        ],
+        "actions": [
+          "research"
+        ],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/keyword-research/SKILL.md"
     },
     {
@@ -77,7 +153,16 @@
       "workspace": "https://getgrowthos.app/dashboard/research",
       "input": "Market, research results and existing page inventory",
       "result": "Ranked opportunities with supporting query and update or create decision",
-      "mcpRead": null,
+      "mcpRead": "research",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read"
+        ],
+        "actions": [],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/content-opportunities/SKILL.md"
     },
     {
@@ -88,7 +173,16 @@
       "workspace": "https://getgrowthos.app/dashboard/research",
       "input": "Research brief, goal, audience and publishing cadence",
       "result": "Weekly schedule with target query, angle, internal link and goal",
-      "mcpRead": null,
+      "mcpRead": "research",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read"
+        ],
+        "actions": [],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/content-plan/SKILL.md"
     },
     {
@@ -99,7 +193,16 @@
       "workspace": "https://getgrowthos.app/dashboard/research",
       "input": "Target search, market and competitor URLs",
       "result": "Comparison table, shared topics, missing evidence and differentiated angle",
-      "mcpRead": null,
+      "mcpRead": "research",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read"
+        ],
+        "actions": [],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/competitor-research/SKILL.md"
     },
     {
@@ -110,7 +213,19 @@
       "workspace": "https://getgrowthos.app/dashboard/writer-v4",
       "input": "Keyword, reader, language and approved sources",
       "result": "Title, introduction, structured draft, sources and open questions",
-      "mcpRead": null,
+      "mcpRead": "research",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read",
+          "mcp-prepare"
+        ],
+        "actions": [
+          "article"
+        ],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/write-seo-article/SKILL.md"
     },
     {
@@ -122,6 +237,15 @@
       "input": "Article body, audience and tone",
       "result": "Before and after passages with an editorial rationale",
       "mcpRead": "articles",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read"
+        ],
+        "actions": [],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/improve-article/SKILL.md"
     },
     {
@@ -133,6 +257,15 @@
       "input": "Draft and original brief",
       "result": "Readiness verdict, quoted passages and prioritised edits",
       "mcpRead": "articles",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read"
+        ],
+        "actions": [],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/article-quality/SKILL.md"
     },
     {
@@ -143,7 +276,20 @@
       "workspace": "https://getgrowthos.app/dashboard/research",
       "input": "Selected research brief, reader and language",
       "result": "Article draft, source mapping and unresolved claims",
-      "mcpRead": null,
+      "mcpRead": "research",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read",
+          "mcp-prepare"
+        ],
+        "actions": [
+          "research",
+          "article"
+        ],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/research-to-article/SKILL.md"
     },
     {
@@ -154,7 +300,16 @@
       "workspace": "https://getgrowthos.app/dashboard/local/reviews",
       "input": "Location and review period",
       "result": "Sample size, theme counts, evidence and an unpublished response",
-      "mcpRead": null,
+      "mcpRead": "locations",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read"
+        ],
+        "actions": [],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/google-reviews/SKILL.md"
     },
     {
@@ -165,7 +320,16 @@
       "workspace": "https://getgrowthos.app/dashboard/local/analytics",
       "input": "Locations, period and comparison metric",
       "result": "Location ranking, metric, coverage and next investigation",
-      "mcpRead": null,
+      "mcpRead": "locations",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read"
+        ],
+        "actions": [],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/location-performance/SKILL.md"
     },
     {
@@ -176,7 +340,16 @@
       "workspace": "https://getgrowthos.app/dashboard/local/optimization",
       "input": "Location and verified business details",
       "result": "Field, observed value, trusted source and proposed correction",
-      "mcpRead": null,
+      "mcpRead": "locations",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read"
+        ],
+        "actions": [],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/business-profile/SKILL.md"
     },
     {
@@ -187,7 +360,16 @@
       "workspace": "https://getgrowthos.app/dashboard/local/maps-reports",
       "input": "Location, keyword and saved Maps scan",
       "result": "Coverage, weakest areas, comparable movement and next checks",
-      "mcpRead": null,
+      "mcpRead": "locations",
+      "access": {
+        "modes": [
+          "pasted-data",
+          "authorised-browser",
+          "mcp-read"
+        ],
+        "actions": [],
+        "simulation": null
+      },
       "instructions": "https://getgrowthos.app/skills/maps-rankings/SKILL.md"
     }
   ]
